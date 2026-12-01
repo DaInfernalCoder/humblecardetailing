@@ -32,7 +32,7 @@
 | /about/ | About Kingwood Mobile Car Detailing | Humble, TX | Detailing That Comes to the Lake Houston Area |
 | /contact/ | Contact Kingwood Mobile Car Detailing | Humble, TX | Call or Book a Visit |
 | /reviews/ | Reviews | Kingwood Mobile Car Detailing | Kingwood, TX | Customer Reviews Live on Google |
-| /gallery/ | Gallery: Mobile Detailing Photos | Kingwood, TX | Trucks, SUVs and Soap: The Work in Pictures |
+| /gallery/ | Gallery: Mobile Detailing Photos | Kingwood, TX | Trucks, SUVs and Soap: Detailing in Pictures |
 | /faq/ | FAQ: Mobile Detailing in Kingwood, TX | Questions | Questions About Mobile Detailing |
 | /blog/ | Blog: Car Care for Kingwood and Lake Houston Drivers | Car Care for Kingwood and the Lake |
 | /blog/after-the-boat-ramp-cleaning-truck/ | Cleaning a Truck After a Day at Lake Houston | Kingwood, TX | After the Boat Ramp: How to Clean a Truck or SUV After Lake Houston |
