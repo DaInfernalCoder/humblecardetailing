@@ -1,26 +1,37 @@
 # Kingwood Mobile Car Detailing
 
-> Appointment-based mobile car detailing in Humble, Texas.
+> Mobile car detailing in Kingwood and the Lake Houston area of Texas: interior detailing, exterior hand wash, mobile car wash and headlight restoration for Kingwood, Humble, Atascocita and Summerwood.
 
-## Primary pages
-- [Homepage](https://kingwoodcardetailing.shop/): Business, service, pricing, process, and contact information.
-- [Services](https://kingwoodcardetailing.shop/#services): Interior, exterior, and complete vehicle detailing options.
-- [Local service information](https://kingwoodcardetailing.shop/#local-detailing): How mobile detailing works in Humble.
-
-## Verified business facts
-- Business name: Kingwood Mobile Car Detailing
-- Primary service area: Humble, Texas
-- Telephone: +1 346-663-1841
-- Service: Appointment-based mobile car detailing
+## Business facts
+- Name: Kingwood Mobile Car Detailing
+- Address: 7518 Kings River Cir, Humble, TX 77346
+- Phone: +1 346-663-1841
 - Booking: https://kingwoodcardetailing.shop/scheduling
+- Pricing: Basic Detail $200, Premium Detail $250, Exterior Wash add-on $50
+- Service areas: Kingwood, Humble, Atascocita, Summerwood
 
-<!-- SEO-NEXT:START -->
-## Expanded pages
+## Services
+- [Interior Car Detailing](https://kingwoodcardetailing.shop/services/interior-car-detailing/): Triple-stage vacuuming, steam and shampoo for trucks, SUVs and family cars.
+- [Exterior Car Detailing](https://kingwoodcardetailing.shop/services/exterior-car-detailing/): Hand wash, rims, tires and door jambs for trucks and SUVs.
+- [Mobile Car Wash](https://kingwoodcardetailing.shop/services/mobile-car-wash/): A hand wash at your driveway, scheduled around your week.
+- [Headlight Restoration & Polishing](https://kingwoodcardetailing.shop/services/headlight-restoration/): Polishing that clears yellow, cloudy lenses on trucks, SUVs and cars.
+
+## Locations
+- [Kingwood](https://kingwoodcardetailing.shop/locations/kingwood-tx/): Pine-shaded streets, golf greens and lake-bound trucks inside the Livable Forest.
+- [Humble](https://kingwoodcardetailing.shop/locations/humble-tx/): Old Humble, the US-59 corridor and neighborhoods near Deerbrook.
+- [Atascocita](https://kingwoodcardetailing.shop/locations/atascocita-tx/): Large subdivisions around Atascocita Road, FM 1960 and the lake.
+- [Summerwood](https://kingwoodcardetailing.shop/locations/summerwood-tx/): A newer planned community near Lake Houston with wide driveways and HOAs.
+
+## Pages
+- [Home](https://kingwoodcardetailing.shop/)
 - [Services](https://kingwoodcardetailing.shop/services/)
-- [Interior Car Detailing](https://kingwoodcardetailing.shop/services/interior-car-detailing/)
-- [Exterior Car Detailing](https://kingwoodcardetailing.shop/services/exterior-car-detailing/)
-- [Mobile Car Wash](https://kingwoodcardetailing.shop/services/mobile-car-wash/)
-- [Headlight Restoration & Polishing](https://kingwoodcardetailing.shop/services/headlight-restoration/)
+- [Locations](https://kingwoodcardetailing.shop/locations/)
 - [About](https://kingwoodcardetailing.shop/about/)
+- [Reviews](https://kingwoodcardetailing.shop/reviews/)
+- [Gallery](https://kingwoodcardetailing.shop/gallery/)
+- [FAQ](https://kingwoodcardetailing.shop/faq/)
 - [Contact](https://kingwoodcardetailing.shop/contact/)
-<!-- SEO-NEXT:END -->
+- [Blog](https://kingwoodcardetailing.shop/blog/)
+- [Cleaning a Truck After a Day at Lake Houston](https://kingwoodcardetailing.shop/blog/after-the-boat-ramp-cleaning-truck/)
+- [Getting a Work Truck Ready for Customers](https://kingwoodcardetailing.shop/blog/work-truck-detail-before-customers/)
+- [Pine Sap and Oak Pollen on Kingwood Paint](https://kingwoodcardetailing.shop/blog/oak-pollen-pine-sap-kingwood-paint/)

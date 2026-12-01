@@ -1,14 +1,20 @@
 {
   "config": {
-    "cleanUrls": true,
-    "trailingSlash": false,
     "headers": [
       {
         "source": "/(.*)",
         "headers": [
           {
+            "key": "Strict-Transport-Security",
+            "value": "max-age=31536000; includeSubDomains"
+          },
+          {
             "key": "X-Content-Type-Options",
             "value": "nosniff"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "SAMEORIGIN"
           },
           {
             "key": "Referrer-Policy",
@@ -17,6 +23,19 @@
           {
             "key": "Permissions-Policy",
             "value": "camera=(), microphone=(), geolocation=()"
+          },
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
+          }
+        ]
+      },
+      {
+        "source": "/assets/(.*)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=86400"
           }
         ]
       }
@@ -53,26 +72,56 @@
     }
   ],
   "files": [
+    "/404.html",
     "/about/index.html",
-    "/assets/detail-buffing.jpg",
-    "/assets/detail-glass.jpg",
-    "/assets/detail-polish.jpg",
-    "/assets/detail-pressure.jpg",
-    "/assets/detail-wet-paint.jpg",
+    "/assets/black-pickup-front-wheel-garage-detail-sm.webp",
+    "/assets/black-pickup-front-wheel-garage-detail.webp",
+    "/assets/black-pickup-tailgate-taillight-polished-sm.webp",
+    "/assets/black-pickup-tailgate-taillight-polished.webp",
+    "/assets/black-suv-soap-wash-lake-houston-area-sm.webp",
+    "/assets/black-suv-soap-wash-lake-houston-area.webp",
     "/assets/favicon.svg",
-    "/assets/hero-route.jpg",
     "/assets/logo.svg",
-    "/assets/service-foam.jpg",
-    "/assets/service-interior.jpg",
-    "/assets/service-wheel.jpg",
+    "/assets/pickup-steering-wheel-dashboard-clean-cabin-sm.webp",
+    "/assets/pickup-steering-wheel-dashboard-clean-cabin.webp",
+    "/assets/rinsing-dark-suv-garage-bay-wash-sm.webp",
+    "/assets/rinsing-dark-suv-garage-bay-wash.webp",
+    "/assets/two-detailers-pressure-rinse-suv-garage-sm.webp",
+    "/assets/two-detailers-pressure-rinse-suv-garage.webp",
+    "/blog/after-the-boat-ramp-cleaning-truck/index.html",
+    "/blog/index.html",
+    "/blog/oak-pollen-pine-sap-kingwood-paint/index.html",
+    "/blog/work-truck-detail-before-customers/index.html",
+    "/c63e9f2b04d85a1ca7e3f59d2b1860af.txt",
     "/contact/index.html",
+    "/faq/index.html",
+    "/gallery/index.html",
     "/index.html",
     "/llms.txt",
-    "/portfolio-components.css",
-    "/portfolio-components.js",
+    "/locations/atascocita-tx/exterior-car-detailing-atascocita/index.html",
+    "/locations/atascocita-tx/headlight-restoration-atascocita/index.html",
+    "/locations/atascocita-tx/index.html",
+    "/locations/atascocita-tx/interior-car-detailing-atascocita/index.html",
+    "/locations/atascocita-tx/mobile-car-wash-atascocita/index.html",
+    "/locations/humble-tx/exterior-car-detailing-humble/index.html",
+    "/locations/humble-tx/headlight-restoration-humble/index.html",
+    "/locations/humble-tx/index.html",
+    "/locations/humble-tx/interior-car-detailing-humble/index.html",
+    "/locations/humble-tx/mobile-car-wash-humble/index.html",
+    "/locations/index.html",
+    "/locations/kingwood-tx/exterior-car-detailing-kingwood/index.html",
+    "/locations/kingwood-tx/headlight-restoration-kingwood/index.html",
+    "/locations/kingwood-tx/index.html",
+    "/locations/kingwood-tx/interior-car-detailing-kingwood/index.html",
+    "/locations/kingwood-tx/mobile-car-wash-kingwood/index.html",
+    "/locations/summerwood-tx/exterior-car-detailing-summerwood/index.html",
+    "/locations/summerwood-tx/headlight-restoration-summerwood/index.html",
+    "/locations/summerwood-tx/index.html",
+    "/locations/summerwood-tx/interior-car-detailing-summerwood/index.html",
+    "/locations/summerwood-tx/mobile-car-wash-summerwood/index.html",
+    "/reviews/index.html",
     "/robots.txt",
     "/script.js",
-    "/seo-pages.css",
     "/services/exterior-car-detailing/index.html",
     "/services/headlight-restoration/index.html",
     "/services/index.html",
