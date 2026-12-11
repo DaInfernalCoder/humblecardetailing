@@ -39,34 +39,60 @@
           }
         ]
       }
+    ],
+    "redirects": [
+      {
+        "source": "/blog/oak-pollen-pine-sap-kingwood-paint",
+        "destination": "/blog/oak-pollen-pine-sap-humble-paint/",
+        "permanent": true
+      },
+      {
+        "source": "/blog/oak-pollen-pine-sap-kingwood-paint/",
+        "destination": "/blog/oak-pollen-pine-sap-humble-paint/",
+        "permanent": true
+      }
     ]
   },
   "domains": [
     {
+      "name": "www.humblecardetailing.us",
+      "apexName": "humblecardetailing.us",
+      "redirect": "humblecardetailing.us",
+      "redirectStatusCode": 308,
+      "verified": true
+    },
+    {
+      "name": "humblecardetailing.us",
+      "apexName": "humblecardetailing.us",
+      "redirect": null,
+      "redirectStatusCode": null,
+      "verified": true
+    },
+    {
       "name": "www.kingwoodcardetailing.shop",
       "apexName": "kingwoodcardetailing.shop",
-      "redirect": "kingwoodcardetailing.shop",
+      "redirect": "humblecardetailing.us",
       "redirectStatusCode": 308,
       "verified": true
     },
     {
       "name": "kingwoodcardetailing.shop",
       "apexName": "kingwoodcardetailing.shop",
-      "redirect": null,
-      "redirectStatusCode": null,
+      "redirect": "humblecardetailing.us",
+      "redirectStatusCode": 308,
       "verified": true
     },
     {
       "name": "www.washgauge.shop",
       "apexName": "washgauge.shop",
-      "redirect": "kingwoodcardetailing.shop",
+      "redirect": "humblecardetailing.us",
       "redirectStatusCode": 308,
       "verified": true
     },
     {
       "name": "washgauge.shop",
       "apexName": "washgauge.shop",
-      "redirect": "kingwoodcardetailing.shop",
+      "redirect": "humblecardetailing.us",
       "redirectStatusCode": 308,
       "verified": true
     }
@@ -90,7 +116,7 @@
     "/assets/two-detailers-pressure-rinse-suv-garage.webp",
     "/blog/after-the-boat-ramp-cleaning-truck/index.html",
     "/blog/index.html",
-    "/blog/oak-pollen-pine-sap-kingwood-paint/index.html",
+    "/blog/oak-pollen-pine-sap-humble-paint/index.html",
     "/blog/work-truck-detail-before-customers/index.html",
     "/c63e9f2b04d85a1ca7e3f59d2b1860af.txt",
     "/contact/index.html",

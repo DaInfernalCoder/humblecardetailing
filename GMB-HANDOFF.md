@@ -8,11 +8,11 @@ Create and launch Wash Gauge Mobile Car Detailing Houston as site 38 of the 100-
 
 - Service: Mobile Car Detailing
 - Market: Houston, Texas
-- Registered domain: `kingwoodcardetailing.shop`
+- Registered domain: `humblecardetailing.us`
 - Public phone: `+1 346-663-1841`
 - Street address: `7518 Kings River Cir, Humble, TX 77346`
 - Registration defaults: 1 year, high privacy with consent, auto-renew off
-- Booking: https://kingwoodcardetailing.shop/scheduling
+- Booking: https://humblecardetailing.us/scheduling
 - Build method: cloned from a validated site family through `scripts/scaffold_sites_from_csv.py`
 - Approval boundary: exact-domain approval is the only launch gate and authorizes the standard automated GitHub, Vercel, custom-host, and DNS workflow
 
@@ -46,3 +46,7 @@ Public GitHub/Vercel/DNS launch and GeoStamp sync remain pending.
 ## Exact next action
 
 Publish the approved site, deploy it to Vercel, connect registrar DNS, and sync GeoStamp.
+
+## October 25 approved domain migration
+
+Owner approved `humblecardetailing.us` as the directly hosted primary website and permanent redirects from `washgauge.shop` and its www alias. Registration verified: one year, high privacy, auto-renew off. Migration commit pushed and Vercel production READY; canonicals, schema URLs, sitemaps, robots and local website records updated. DNS is being connected through Spaceship A/CNAME records while retaining nameservers. Final HTTPS/route/redirect verification is recorded centrally in `_GMB Operations/exact-match-domains/live-verification.json`; do not assume forwarding is complete without its per-domain result. Preserve business name, phone, address, Google profile and review state.

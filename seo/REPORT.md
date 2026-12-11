@@ -1,10 +1,10 @@
-# SEO report: Kingwood Mobile Car Detailing (kingwoodcardetailing.shop)
+# SEO report: Humble Mobile Car Detailing (humblecardetailing.us)
 
 Built 2026-12-01 with the make-gmb seo checklist.
 
 ## seo_check.py
 ```
-SEO check: https://kingwoodcardetailing.shop  pages crawled: 36
+SEO check: https://humblecardetailing.us  pages crawled: 36
 0 BLOCK failures, 149 warnings
 ```
 

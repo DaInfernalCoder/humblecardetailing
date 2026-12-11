@@ -16,4 +16,4 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-Sitemap: https://kingwoodcardetailing.shop/sitemap.xml
+Sitemap: https://humblecardetailing.us/sitemap.xml
